@@ -26,7 +26,6 @@ function prosesPenarikan(npm, kelas, saldo, nominalTarik) {
     }
 }
 
-
 prosesPenarikan("251713263", "A", 500000, 0);
 prosesPenarikan("251713263", "A", 500000, 750000);
 prosesPenarikan("251713263", "A", 500000, 200000);
